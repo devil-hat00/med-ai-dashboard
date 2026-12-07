@@ -4,7 +4,8 @@ import {AreaChart,Area,LineChart,Line,XAxis,YAxis,Tooltip,ResponsiveContainer,Ca
 import {Droplets,LayoutDashboard,Activity,HeartPulse,AlertTriangle,MessageCircle,Settings,Search,Sun,Moon,Upload,Download,Sparkles,ShieldCheck,Globe2,ChevronDown,Plus,RefreshCw,CheckCircle2,Clock3,MapPin,Database,Menu,X,FlaskConical,ArrowUpRight,Filter} from 'lucide-react';
 import './style.css';
 
-const API=import.meta.env.VITE_API_URL||'http://localhost:8000';
+
+const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
 const palette=['#4bd5c2','#ffb45f','#fb7185'];
 const fmt=(n,d=1)=>Number(n??0).toFixed(d);
 function App(){

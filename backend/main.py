@@ -8,8 +8,15 @@ import sqlite3, csv, io, json, random, os
 
 DB = Path(__file__).with_name("med_ai.db")
 app = FastAPI(title="MED-AI Community Intelligence API", version="1.0.0")
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
-
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://med-ai-dashboard-delta.vercel.app"
+    ],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 class SampleIn(BaseModel):
     site_id: str
     site_name: str
