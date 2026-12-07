@@ -1,0 +1,2 @@
+site_id,site_name,sampled_at,ph,tds,turbidity,temperature,dissolved_oxygen,chlorine,notes
+MW-011,Demo Clinic Tank,2026-11-21T09:30:00,7.1,280,0.8,24.5,7.2,0.35,Example imported reading
